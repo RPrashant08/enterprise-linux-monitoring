@@ -1,0 +1,6 @@
+[Unit]
+Description=Enterprise Linux Nginx Auto Healing
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/libexec/enterprise-monitoring/auto_heal.sh
